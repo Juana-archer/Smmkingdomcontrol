@@ -395,6 +395,12 @@
       "api_hash_hash": "8b8888ebfc0491a1031bcd88cc196fed000ce4e46bf64f5d88bcd790d7dafadf",
       "date_liaison": "2026-11-24 21:11:07",
       "statut": "verrouille"
+    },
+    "leondoue4g": {
+      "device_id": "DEV_b62e508ff35c64295034",
+      "api_hash_hash": "1e67d178c15dd15d9db208911e83c3daaf4af1cefc4cc424beba9688d57e0e88",
+      "date_liaison": "2026-11-29 16:14:04",
+      "statut": "verrouille"
     }
   }
 }
