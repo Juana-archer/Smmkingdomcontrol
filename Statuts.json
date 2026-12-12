@@ -2732,6 +2732,18 @@
       "last_calculation_time": "2026-12-13 01:29:25",
       "timezone": "Indian/Antananarivo (UTC+3)",
       "last_update": "2026-12-13 01:29:25"
+    },
+    "juanndeh": {
+      "android_id": "juanndeh",
+      "activation_date": "2026-12-13",
+      "activation_time": "02:23:54",
+      "expiration_date": "2029-01-14",
+      "expiration_time": "02:23:54",
+      "status": "active",
+      "remaining_seconds_base": 65923200,
+      "last_calculation_time": "2026-12-13 02:23:54",
+      "timezone": "Indian/Antananarivo (UTC+3)",
+      "last_update": "2026-12-13 02:23:54"
     }
   }
 }
