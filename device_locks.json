@@ -401,6 +401,12 @@
       "api_hash_hash": "1e67d178c15dd15d9db208911e83c3daaf4af1cefc4cc424beba9688d57e0e88",
       "date_liaison": "2026-11-29 16:14:30",
       "statut": "verrouille"
+    },
+    "vaohou2": {
+      "device_id": "DEV_3156608ea24c15a02917",
+      "api_hash_hash": "1ebd20479324823b9264bafc994eb906c8a489ec6648681d5d003b77c79403cf",
+      "date_liaison": "2026-12-13 01:06:49",
+      "statut": "verrouille"
     }
   }
 }
