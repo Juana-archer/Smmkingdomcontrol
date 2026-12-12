@@ -2720,6 +2720,18 @@
       "last_calculation_time": "2026-12-13 00:56:14",
       "timezone": "Indian/Antananarivo (UTC+3)",
       "last_update": "2026-12-13 00:56:14"
+    },
+    "vaohouy2": {
+      "android_id": "vaohouy2",
+      "activation_date": "2026-12-13",
+      "activation_time": "01:29:25",
+      "expiration_date": "2026-12-20",
+      "expiration_time": "01:29:25",
+      "status": "active",
+      "remaining_seconds_base": 604800,
+      "last_calculation_time": "2026-12-13 01:29:25",
+      "timezone": "Indian/Antananarivo (UTC+3)",
+      "last_update": "2026-12-13 01:29:25"
     }
   }
 }
