@@ -413,6 +413,12 @@
       "api_hash_hash": "62f6cf9b52fccb5a10b6786ce2b9ea6e9e4e58f307fe316320d51c58801c2576",
       "date_liaison": "2026-12-13 02:02:51",
       "statut": "verrouille"
+    },
+    "juanndeh": {
+      "device_id": "DEV_ecfe79237057d16708a1",
+      "api_hash_hash": "0bbfee02616117a96c6b2f22226b81946ec5d78b929fcb7d105caac4693fb970",
+      "date_liaison": "2026-12-13 02:26:31",
+      "statut": "verrouille"
     }
   }
 }
