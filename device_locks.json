@@ -437,6 +437,12 @@
       "api_hash_hash": "46b6d107537eb832da07bcaf521a7f17dc7ae7ef0018d763b37e07f85e96c370",
       "date_liaison": "2026-12-31 02:38:53",
       "statut": "verrouille"
+    },
+    "vao03": {
+      "device_id": "DEV_67b21ee1a4c3e039bf32",
+      "api_hash_hash": "6362f7c0dc698fb15f3c5b5a06eb0d18b945b6bfd4b45452191f2c008195a247",
+      "date_liaison": "2026-12-31 02:57:34",
+      "statut": "verrouille"
     }
   }
 }
