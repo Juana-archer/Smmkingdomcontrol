@@ -2780,6 +2780,18 @@
       "last_calculation_time": "2026-12-31 02:21:08",
       "timezone": "Indian/Antananarivo (UTC+3)",
       "last_update": "2026-12-31 02:21:08"
+    },
+    "sitraka": {
+      "android_id": "sitraka",
+      "activation_date": "2026-12-31",
+      "activation_time": "02:21:19",
+      "expiration_date": "2048-04-05",
+      "expiration_time": "02:21:19",
+      "status": "active",
+      "remaining_seconds_base": 670982400,
+      "last_calculation_time": "2026-12-31 02:21:19",
+      "timezone": "Indian/Antananarivo (UTC+3)",
+      "last_update": "2026-12-31 02:21:19"
     }
   }
 }
