@@ -426,6 +426,12 @@
       "date_liaison": "2026-12-31 02:26:15",
       "statut": "verrouille"
     },
+    "sitraka": {
+      "device_id": "DEV_9a56de501bc80745e1fc",
+      "api_hash_hash": "76899de81dc0cdf902b16370292ae3c49bfc458f0c83a9f1ca51960c7506a4a4",
+      "date_liaison": "2026-12-31 02:38:59",
+      "statut": "verrouille"
+    },
     "vao02": {
       "device_id": "DEV_b86050ab916f0aa95ee8",
       "api_hash_hash": "46b6d107537eb832da07bcaf521a7f17dc7ae7ef0018d763b37e07f85e96c370",
