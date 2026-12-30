@@ -2744,6 +2744,18 @@
       "last_calculation_time": "2026-12-13 02:23:54",
       "timezone": "Indian/Antananarivo (UTC+3)",
       "last_update": "2026-12-13 02:23:54"
+    },
+    "vao1": {
+      "android_id": "vao1",
+      "activation_date": "2026-12-31",
+      "activation_time": "02:20:40",
+      "expiration_date": "2053-10-07",
+      "expiration_time": "02:20:40",
+      "status": "active",
+      "remaining_seconds_base": 844732800,
+      "last_calculation_time": "2026-12-31 02:20:40",
+      "timezone": "Indian/Antananarivo (UTC+3)",
+      "last_update": "2026-12-31 02:20:40"
     }
   }
 }
